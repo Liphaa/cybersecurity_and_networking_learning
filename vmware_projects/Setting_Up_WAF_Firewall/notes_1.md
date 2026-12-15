@@ -195,7 +195,7 @@ To make a private key, you follow the following steps I made a folder to keep it
 sudo mkdir /etc/ssl/dvwa
 cd /etc/ssl/dvwa
 openssl genrsa -out priv.key 4096
-openssl req -new -new priv.key -out priv.csr
+openssl req -new -key priv.key -out priv.csr
 openssl x509 -req -days 36 -in priv.csr -signkey priv.key -out priv.crt
 ```
 
